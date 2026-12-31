@@ -1,6 +1,7 @@
+#include"phone.h"
 #include<stdio.h>
 #include<string.h>
-#include"phone.h"
+
 
 int main() {
 

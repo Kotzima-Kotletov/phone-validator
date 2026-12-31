@@ -1,14 +1,15 @@
+#include"phone.h"
 #include<string.h>
 #include<ctype.h>
-#include"phone.h"
 
 
-const char* t1 = "+7(XXX) XXX-XX-XX";
-const char* t2 = "+7XXXXXXXXXX";
-const char* t3 = "8XXXXXXXXXX";
-const char* t4 = "8 (XXX) XXX-XX-XX";
 
-bool matches_template(const char* s, const char* templ){
+static const char* t1 = "+7(XXX) XXX-XX-XX";
+static const char* t2 = "+7XXXXXXXXXX";
+static const char* t3 = "8XXXXXXXXXX";
+static const char* t4 = "8 (XXX) XXX-XX-XX";
+
+static bool matches_template(const char* s, const char* templ){
     
     if(strlen(s) != strlen(templ)) return false;
 
