@@ -1,7 +1,6 @@
-#include<stdio.h>
 #include<string.h>
 #include<ctype.h>
-#include<stdbool.h>
+#include"phone.h"
 
 
 const char* t1 = "+7(XXX) XXX-XX-XX";
@@ -45,32 +44,3 @@ bool is_valid_phone (const char* s){
 
     return false;
 }
-
-
-int main() {
-
-
-    char line[100];
-
-    while(1){
-        printf("Введите номер телефона: ");
-        if(fgets(line, sizeof(line), stdin) == NULL){
-            printf("\nВвод прерван\n");
-            return 1;
-        }
-        line[strcspn(line, "\n")] = '\0';
-
-        if(is_valid_phone(line)) {
-            break;
-        }
-
-        printf("Некорректный ввод\n");
-    }
-
-
-    printf("Отлично!!! Номер принят\n");
-
-    return 0;
-
-}
-

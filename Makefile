@@ -4,8 +4,8 @@ TARGET = phone_validator
 
 all: $(TARGET)
 
-$(TARGET) : phone_validator.c
-	$(CC) $(CFLAGS) -o $@ $< 
+$(TARGET) : main.c phone.c phone.h 
+	$(CC) $(CFLAGS) -o $@ main.c phone.c 
 
 clean:
 	rm -f $(TARGET) *.o
