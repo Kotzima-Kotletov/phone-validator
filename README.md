@@ -1,45 +1,51 @@
-Phone Validator
-===============
+# Phone Validator
 
 Валидатор российских номеров телефона на C.
 
-Форматы
--------
+## Форматы
 
 Принимаются:
 
-  +7XXXXXXXXXX
-  8XXXXXXXXXX
-  +7(XXX) XXX-XX-XX
-  8 (XXX) XXX-XX-XX
+- `+7XXXXXXXXXX`
+- `8XXXXXXXXXX`
+- `+7(XXX) XXX-XX-XX`
+- `8 (XXX) XXX-XX-XX`
 
-Сборка
-------
+## Сборка
 
-  make
+```bash
+make
+```
 
-Запуск
-------
+## Запуск
 
-  ./phone_validator
+```bash
+./phone_validator
+```
 
-Пример
-------
+## Пример
 
-  $ ./phone_validator
-  Введите номер телефона: +7(999) 123-45-67
-  Отлично!!! Номер принят
+```bash
+$ ./phone_validator
+Введите номер телефона: +7(999) 123-45-67
+Отлично!!! Номер принят
+```
 
-Тесты
------
+## Тесты
 
-  make test
+```bash
+make test
+```
 
-Структура
----------
+## Структура
 
-  phone.h     — объявления публичного API
-  phone.c     — реализация валидации
-  main.c      — точка входа
-  test.c      — unit-тесты
-  Makefile    — сборка
+```
+.
+├── main.c # точка входа
+├── phone.c # реализация валидации
+├── phone.h # объявления публичного API
+├── test.c # unit-тесты
+├── Makefile # сборка
+├── README.txt # этот файл
+└── .gitignore # игнорируем бинарники
+```
